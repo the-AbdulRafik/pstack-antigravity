@@ -11,3 +11,5 @@ All notable changes to `pstack-antigravity` are documented in this file.
 - Migrated `poteto-agent` subagent to `Gemini Helium (Medium)` and `comment-sicko` to `Gemini Helium (Low)`.
 - Updated `models.json` role defaults, available model list, and legacy `flash`/`flash_lite` backward-compatibility aliases.
 - Updated `tools/generate-skills.mjs` and 10 routed skills to use Gemini Helium/Hydrogen identifiers.
+
+## [1.2.0] - 2026-11-27
