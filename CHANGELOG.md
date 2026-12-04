@@ -8,3 +8,4 @@ All notable changes to `pstack-antigravity` are documented in this file.
 - New `tests/model-matrix.test.mjs` unit test verifying all subagent and plugin model slugs against Antigravity runtime enums.
 - Live progress tracking (`update_steps`, `update_focus`) and native `swarm` orchestration mappings in `antigravity-tools.md`.
 ### Changed
+- Migrated `poteto-agent` subagent to `Gemini Helium (Medium)` and `comment-sicko` to `Gemini Helium (Low)`.
