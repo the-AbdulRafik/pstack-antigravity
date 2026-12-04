@@ -6,3 +6,4 @@ All notable changes to `pstack-antigravity` are documented in this file.
 ### Added
 - Native **Gemini Helium** and **Gemini Hydrogen** dual-provider support across all 4 thinking levels (`Low`, `Medium`, `High`, `XHigh`).
 - New `tests/model-matrix.test.mjs` unit test verifying all subagent and plugin model slugs against Antigravity runtime enums.
+- Live progress tracking (`update_steps`, `update_focus`) and native `swarm` orchestration mappings in `antigravity-tools.md`.
