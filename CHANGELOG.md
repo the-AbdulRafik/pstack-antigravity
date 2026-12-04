@@ -9,3 +9,4 @@ All notable changes to `pstack-antigravity` are documented in this file.
 - Live progress tracking (`update_steps`, `update_focus`) and native `swarm` orchestration mappings in `antigravity-tools.md`.
 ### Changed
 - Migrated `poteto-agent` subagent to `Gemini Helium (Medium)` and `comment-sicko` to `Gemini Helium (Low)`.
+- Updated `models.json` role defaults, available model list, and legacy `flash`/`flash_lite` backward-compatibility aliases.
