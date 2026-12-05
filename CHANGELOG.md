@@ -18,3 +18,4 @@ All notable changes to `pstack-antigravity` are documented in this file.
 - Added `xhigh` reasoning effort support in `models.json`.
 
 ## [1.1.0] - 2026-11-03
+### Added
