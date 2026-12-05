@@ -13,3 +13,4 @@ All notable changes to `pstack-antigravity` are documented in this file.
 - Updated `tools/generate-skills.mjs` and 10 routed skills to use Gemini Helium/Hydrogen identifiers.
 
 ## [1.2.0] - 2026-11-27
+### Changed
