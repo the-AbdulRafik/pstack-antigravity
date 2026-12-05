@@ -14,3 +14,4 @@ All notable changes to `pstack-antigravity` are documented in this file.
 
 ## [1.2.0] - 2026-11-27
 ### Changed
+- Transitioned from legacy Gemini 3.8 Flash tiers to Gemini 4 Hydrogen-first architecture.
