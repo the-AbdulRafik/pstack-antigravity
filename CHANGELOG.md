@@ -26,3 +26,4 @@ All notable changes to `pstack-antigravity` are documented in this file.
 
 ## [1.0.0] - 2026-10-26
 ### Added
+- Initial native Google Antigravity port with 65 skills, 23 playbooks, 4 leaf subagents, and 7 behavioral evals.
