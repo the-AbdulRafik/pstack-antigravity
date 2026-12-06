@@ -25,3 +25,4 @@ All notable changes to `pstack-antigravity` are documented in this file.
 - Added deprecation advisory on `interrogate` in favor of empirical driver skills.
 
 ## [1.0.0] - 2026-10-26
+### Added
