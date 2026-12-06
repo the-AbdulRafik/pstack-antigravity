@@ -21,3 +21,4 @@ All notable changes to `pstack-antigravity` are documented in this file.
 ### Added
 - Empirical verification gate in `thermo-nuclear-review` rejecting abstract-only reviews.
 - Automated upstream drift detection workflow (`sync-upstream.yml` & `check-upstream-drift.mjs`).
+### Deprecated
