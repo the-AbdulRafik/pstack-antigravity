@@ -23,3 +23,5 @@ All notable changes to `pstack-antigravity` are documented in this file.
 - Automated upstream drift detection workflow (`sync-upstream.yml` & `check-upstream-drift.mjs`).
 ### Deprecated
 - Added deprecation advisory on `interrogate` in favor of empirical driver skills.
+
+## [1.0.0] - 2026-10-26
