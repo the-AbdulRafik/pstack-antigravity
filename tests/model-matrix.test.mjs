@@ -22,3 +22,15 @@ const VALID_ANTIGRAVITY_MODELS = new Set([
   'Gemini Hydrogen (XHigh)',
 ]);
 
+console.log('Running test: model-matrix...');
+
+// 1. Validate models.json
+const modelsPath = join(rootDir, '.agents', 'plugins', 'pstack', 'models.json');
+const modelsConfig = JSON.parse(readFileSync(modelsPath, 'utf8'));
+
+for (const model of modelsConfig.available) {
+  assert(VALID_ANTIGRAVITY_MODELS.has(model), `Invalid available model in models.json: ${model}`);
+}
+
+for (const role of modelsConfig.roles) {
+  if (role.model !== 'panel') {
