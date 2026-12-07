@@ -46,3 +46,11 @@ const subagentsDir = join(rootDir, '.agents', 'subagents');
 const subagentFiles = readdirSync(subagentsDir).filter(f => f.endsWith('.json'));
 
 for (const file of subagentFiles) {
+  const manifest = JSON.parse(readFileSync(join(subagentsDir, file), 'utf8'));
+  assert(
+    VALID_ANTIGRAVITY_MODELS.has(manifest.model),
+    `Invalid model in subagent ${file}: ${manifest.model}`
+  );
+}
+
+console.log('✔ PASS: model-matrix (all models match Antigravity Helium/Hydrogen runtime slugs)');
