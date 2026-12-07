@@ -34,3 +34,15 @@ for (const model of modelsConfig.available) {
 
 for (const role of modelsConfig.roles) {
   if (role.model !== 'panel') {
+    assert(
+      VALID_ANTIGRAVITY_MODELS.has(role.model),
+      `Invalid role model for ${role.role} in models.json: ${role.model}`
+    );
+  }
+}
+
+// 2. Validate subagent manifests
+const subagentsDir = join(rootDir, '.agents', 'subagents');
+const subagentFiles = readdirSync(subagentsDir).filter(f => f.endsWith('.json'));
+
+for (const file of subagentFiles) {
