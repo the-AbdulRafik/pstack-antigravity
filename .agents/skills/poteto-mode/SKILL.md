@@ -161,7 +161,7 @@ A large or cross-cutting effort (a migration across many call sites, an ambitiou
 
 Role defaults, stamped from `plugins/pstack/models.json` (edit there, rerun `tools/generate.mjs`). A matching role line in the `pstack-models.md` override sheet overrides each at runtime; `/setup-pstack` writes it and lists its path per runtime.
 
-- feature, refactoring: `Gemini 3.8 Flash`
+- feature, refactoring: `Gemini Helium (Medium)`
 - bug-fix: `Gemini Helium (High)`
 - perf-issue: `Gemini Helium (High)`
 - hillclimb: `Gemini Helium (High)`
