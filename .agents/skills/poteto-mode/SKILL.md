@@ -166,7 +166,7 @@ Role defaults, stamped from `plugins/pstack/models.json` (edit there, rerun `too
 - perf-issue: `Gemini Helium (High)`
 - hillclimb: `Gemini Helium (High)`
 - judgment and prose: `Gemini Helium (High)`
-- strongest judgment: `Gemini 3.8 Pro / High Reasoning`
+- strongest judgment: `Gemini Helium (XHigh)`
 
 ## Reasoning effort
 
