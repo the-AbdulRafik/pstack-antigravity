@@ -37,7 +37,7 @@ Launch all reviewers in a single message with the `invoke_subagent` tool, one pe
 | Subagent | Default model |
 |----------|---------------|
 | Reviewer A | `Gemini Helium (High)` |
-| Reviewer B | `Gemini 3.8 Pro / High Reasoning` |
+| Reviewer B | `Gemini Helium (XHigh)` |
 | Reviewer C | `Gemini 3.8 Flash` |
 | Reviewer D | `Gemini 3.8 Flash Lite` |
 
