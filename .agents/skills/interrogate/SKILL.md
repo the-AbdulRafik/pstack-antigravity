@@ -36,7 +36,7 @@ Launch all reviewers in a single message with the `invoke_subagent` tool, one pe
 
 | Subagent | Default model |
 |----------|---------------|
-| Reviewer A | `Gemini 3.8 Flash (High Reasoning)` |
+| Reviewer A | `Gemini Helium (High)` |
 | Reviewer B | `Gemini 3.8 Pro / High Reasoning` |
 | Reviewer C | `Gemini 3.8 Flash` |
 | Reviewer D | `Gemini 3.8 Flash Lite` |
@@ -85,4 +85,4 @@ You are the lead reviewer, a pragmatic senior engineer, not a neutral aggregator
 
 ## Reasoning effort
 
-A role value in the override sheet may name a reasoning effort after its model, as in `Gemini 3.8 Flash (High Reasoning) @xhigh`. Levels on Claude Code: `low`, `medium`, `high`, `xhigh`, `max`. Which ones apply depends on the model. A value without `@` takes the sheet's `default effort` line, a level or `session`, and `session` when the sheet has no such line. `session` sets no effort, so the dispatch is the usual one. Strip the suffix before reading the model: `inherit-parent` or `auto` still omits `model` at every level, and a model name is passed as `model`. Pass the level as the dispatch's effort field and keep the `subagent_type` you would otherwise use. That is `effort` on the Claude Code `Agent` call and `reasoning_effort` on Codex's `spawn_agent`. On Muse it is `effort` on a Workflow child; a `subagent_spawn` dispatch keeps the session's effort.
+A role value in the override sheet may name a reasoning effort after its model, as in `Gemini Helium (High) @xhigh`. Levels on Claude Code: `low`, `medium`, `high`, `xhigh`, `max`. Which ones apply depends on the model. A value without `@` takes the sheet's `default effort` line, a level or `session`, and `session` when the sheet has no such line. `session` sets no effort, so the dispatch is the usual one. Strip the suffix before reading the model: `inherit-parent` or `auto` still omits `model` at every level, and a model name is passed as `model`. Pass the level as the dispatch's effort field and keep the `subagent_type` you would otherwise use. That is `effort` on the Claude Code `Agent` call and `reasoning_effort` on Codex's `spawn_agent`. On Muse it is `effort` on a Workflow child; a `subagent_spawn` dispatch keeps the session's effort.
