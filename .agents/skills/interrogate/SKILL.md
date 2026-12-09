@@ -38,8 +38,8 @@ Launch all reviewers in a single message with the `invoke_subagent` tool, one pe
 |----------|---------------|
 | Reviewer A | `Gemini Helium (High)` |
 | Reviewer B | `Gemini Helium (XHigh)` |
-| Reviewer C | `Gemini 3.8 Flash` |
-| Reviewer D | `Gemini 3.8 Flash Lite` |
+| Reviewer C | `Gemini Helium (Medium)` |
+| Reviewer D | `Gemini Helium (Low)` |
 
 Each reviewer gets `subagent_type: "general-purpose"`, `readonly: true`, and `model` set to its configured entry, or its table default when there is no configured line. Omit `model` for an `auto` or `inherit-parent` entry, so that reviewer runs on the parent model.
 
