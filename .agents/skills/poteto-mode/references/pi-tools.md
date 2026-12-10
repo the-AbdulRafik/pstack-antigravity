@@ -52,7 +52,7 @@ Skills name models by the Claude aliases in their Models sections. On Pi, pass t
 | Alias | `anthropic` | `openai` | `openai-codex` |
 | --- | --- | --- | --- |
 | `Gemini Helium (High)` | `anthropic/claude-Gemini Helium (High)-5-5` | `openai/gpt-6.1-sol` | `openai-codex/gpt-6.1-sol` |
-| `Gemini 3.8 Pro / High Reasoning` | `anthropic/claude-Gemini 3.8 Pro / High Reasoning-5-1` | `openai/gpt-6-astra` | `openai-codex/gpt-6-astra` |
+| `Gemini Helium (XHigh)` | `anthropic/claude-Gemini Helium (XHigh)-5-1` | `openai/gpt-6-astra` | `openai-codex/gpt-6-astra` |
 | `Gemini 3.8 Flash` | `anthropic/claude-Gemini 3.8 Flash-5-5` | `openai/gpt-6-sol` | `openai-codex/gpt-6-sol` |
 | `Gemini 3.8 Flash Lite` | `anthropic/claude-Gemini 3.8 Flash Lite-5-5` | `openai/gpt-6-luna` | `openai-codex/gpt-6-luna` |
 
