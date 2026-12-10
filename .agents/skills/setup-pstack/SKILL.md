@@ -58,25 +58,25 @@ Write the current runtime's sheet with the shape below. Overwrite the whole file
 ```markdown
 # pstack model configuration
 
-Per-role model overrides for pstack skills. Each pstack SKILL.md names its defaults in a Models section; the values here override those defaults. Delete a line to fall back to the skill default. A value of `inherit-parent` or `auto` runs that role on the parent session's model (the `Agent` call omits `model`); an alias entry in a panel list still counts toward that panel's fan-out. A model may carry a reasoning effort, as in `Gemini 3.8 Flash (High Reasoning) @xhigh` (levels: low, medium, high, xhigh, max); the role's subagent then runs at that level, each entry of a panel list on its own. `default effort` sets the level for a value without one; `session` keeps the parent session's effort. `session hook: off` stops the Claude Code, Codex, or Muse SessionStart hook, or the pstack Pi extension, from injecting the poteto-mode mandate; any other value, or no line, leaves it on.
+Per-role model overrides for pstack skills. Each pstack SKILL.md names its defaults in a Models section; the values here override those defaults. Delete a line to fall back to the skill default. A value of `inherit-parent` or `auto` runs that role on the parent session's model (the `Agent` call omits `model`); an alias entry in a panel list still counts toward that panel's fan-out. A model may carry a reasoning effort, as in `Gemini Helium (High) @xhigh` (levels: low, medium, high, xhigh, max); the role's subagent then runs at that level, each entry of a panel list on its own. `default effort` sets the level for a value without one; `session` keeps the parent session's effort. `session hook: off` stops the Claude Code, Codex, or Muse SessionStart hook, or the pstack Pi extension, from injecting the poteto-mode mandate; any other value, or no line, leaves it on.
 
 feature, refactoring: Gemini 3.8 Flash
-bug-fix: Gemini 3.8 Flash (High Reasoning)
-perf-issue: Gemini 3.8 Flash (High Reasoning)
-hillclimb: Gemini 3.8 Flash (High Reasoning)
-judgment and prose: Gemini 3.8 Flash (High Reasoning)
+bug-fix: Gemini Helium (High)
+perf-issue: Gemini Helium (High)
+hillclimb: Gemini Helium (High)
+judgment and prose: Gemini Helium (High)
 strongest judgment: Gemini 3.8 Pro / High Reasoning
-how explorer: Gemini 3.8 Flash (High Reasoning)
-how explainer: Gemini 3.8 Flash (High Reasoning)
-why investigators: Gemini 3.8 Flash (High Reasoning)
-why synthesizer: Gemini 3.8 Flash (High Reasoning)
-reflect tooling: Gemini 3.8 Flash (High Reasoning)
-reflect judgment, divergent, synthesizer: Gemini 3.8 Flash (High Reasoning)
-arena runners: Gemini 3.8 Flash (High Reasoning), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
-arena cross-judge pool: Gemini 3.8 Flash (High Reasoning), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
-swarm workers: Gemini 3.8 Flash (High Reasoning)
-architect runners: Gemini 3.8 Flash (High Reasoning), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
-interrogate reviewers: Gemini 3.8 Flash (High Reasoning), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
+how explorer: Gemini Helium (High)
+how explainer: Gemini Helium (High)
+why investigators: Gemini Helium (High)
+why synthesizer: Gemini Helium (High)
+reflect tooling: Gemini Helium (High)
+reflect judgment, divergent, synthesizer: Gemini Helium (High)
+arena runners: Gemini Helium (High), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
+arena cross-judge pool: Gemini Helium (High), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
+swarm workers: Gemini Helium (High)
+architect runners: Gemini Helium (High), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
+interrogate reviewers: Gemini Helium (High), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
 
 default effort: session
 session hook: on
@@ -121,8 +121,8 @@ The role lines are the same everywhere. What differs is the sheet path, how the 
 
 Stamped from `plugins/pstack/models.json` (edit there, rerun `tools/generate.mjs`).
 
-- Available Claude models: `Gemini 3.8 Flash (High Reasoning)`, `Gemini 3.8 Pro / High Reasoning`, `Gemini 3.8 Flash`, `Gemini 3.8 Flash Lite`
-- Default panel: `Gemini 3.8 Flash (High Reasoning)`, `Gemini 3.8 Pro / High Reasoning`, `Gemini 3.8 Flash`, `Gemini 3.8 Flash Lite`
+- Available Claude models: `Gemini Helium (High)`, `Gemini 3.8 Pro / High Reasoning`, `Gemini 3.8 Flash`, `Gemini 3.8 Flash Lite`
+- Default panel: `Gemini Helium (High)`, `Gemini 3.8 Pro / High Reasoning`, `Gemini 3.8 Flash`, `Gemini 3.8 Flash Lite`
 - Reasoning effort levels: `low`, `medium`, `high`, `xhigh`, `max`
 - Default reasoning effort: `session`
-- Single-role default: `Gemini 3.8 Flash (High Reasoning)`
+- Single-role default: `Gemini Helium (High)`
