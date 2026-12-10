@@ -65,18 +65,18 @@ bug-fix: Gemini Helium (High)
 perf-issue: Gemini Helium (High)
 hillclimb: Gemini Helium (High)
 judgment and prose: Gemini Helium (High)
-strongest judgment: Gemini 3.8 Pro / High Reasoning
+strongest judgment: Gemini Helium (XHigh)
 how explorer: Gemini Helium (High)
 how explainer: Gemini Helium (High)
 why investigators: Gemini Helium (High)
 why synthesizer: Gemini Helium (High)
 reflect tooling: Gemini Helium (High)
 reflect judgment, divergent, synthesizer: Gemini Helium (High)
-arena runners: Gemini Helium (High), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
-arena cross-judge pool: Gemini Helium (High), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
+arena runners: Gemini Helium (High), Gemini Helium (XHigh), Gemini 3.8 Flash, Gemini 3.8 Flash Lite
+arena cross-judge pool: Gemini Helium (High), Gemini Helium (XHigh), Gemini 3.8 Flash, Gemini 3.8 Flash Lite
 swarm workers: Gemini Helium (High)
-architect runners: Gemini Helium (High), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
-interrogate reviewers: Gemini Helium (High), Gemini 3.8 Pro / High Reasoning, Gemini 3.8 Flash, Gemini 3.8 Flash Lite
+architect runners: Gemini Helium (High), Gemini Helium (XHigh), Gemini 3.8 Flash, Gemini 3.8 Flash Lite
+interrogate reviewers: Gemini Helium (High), Gemini Helium (XHigh), Gemini 3.8 Flash, Gemini 3.8 Flash Lite
 
 default effort: session
 session hook: on
@@ -121,8 +121,8 @@ The role lines are the same everywhere. What differs is the sheet path, how the 
 
 Stamped from `plugins/pstack/models.json` (edit there, rerun `tools/generate.mjs`).
 
-- Available Claude models: `Gemini Helium (High)`, `Gemini 3.8 Pro / High Reasoning`, `Gemini 3.8 Flash`, `Gemini 3.8 Flash Lite`
-- Default panel: `Gemini Helium (High)`, `Gemini 3.8 Pro / High Reasoning`, `Gemini 3.8 Flash`, `Gemini 3.8 Flash Lite`
+- Available Claude models: `Gemini Helium (High)`, `Gemini Helium (XHigh)`, `Gemini 3.8 Flash`, `Gemini 3.8 Flash Lite`
+- Default panel: `Gemini Helium (High)`, `Gemini Helium (XHigh)`, `Gemini 3.8 Flash`, `Gemini 3.8 Flash Lite`
 - Reasoning effort levels: `low`, `medium`, `high`, `xhigh`, `max`
 - Default reasoning effort: `session`
 - Single-role default: `Gemini Helium (High)`
