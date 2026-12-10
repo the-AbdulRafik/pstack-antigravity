@@ -51,14 +51,14 @@ Skills name models by the Claude aliases in their Models sections. On Pi, pass t
 
 | Alias | `anthropic` | `openai` | `openai-codex` |
 | --- | --- | --- | --- |
-| `Gemini 3.8 Flash (High Reasoning)` | `anthropic/claude-Gemini 3.8 Flash (High Reasoning)-5-5` | `openai/gpt-6.1-sol` | `openai-codex/gpt-6.1-sol` |
+| `Gemini Helium (High)` | `anthropic/claude-Gemini Helium (High)-5-5` | `openai/gpt-6.1-sol` | `openai-codex/gpt-6.1-sol` |
 | `Gemini 3.8 Pro / High Reasoning` | `anthropic/claude-Gemini 3.8 Pro / High Reasoning-5-1` | `openai/gpt-6-astra` | `openai-codex/gpt-6-astra` |
 | `Gemini 3.8 Flash` | `anthropic/claude-Gemini 3.8 Flash-5-5` | `openai/gpt-6-sol` | `openai-codex/gpt-6-sol` |
 | `Gemini 3.8 Flash Lite` | `anthropic/claude-Gemini 3.8 Flash Lite-5-5` | `openai/gpt-6-luna` | `openai-codex/gpt-6-luna` |
 
 Pi warns that Anthropic bills Claude used through Pi per token, as extra usage, even on a Claude subscription. Pi shows that warning only in interactive mode, never for the `pi --mode rpc` children the `agent` tool runs.
 
-A `pi models: Gemini 3.8 Flash (High Reasoning)=<provider/id>, Gemini 3.8 Flash=<provider/id>` line in the Pi override sheet points each alias it names at another Pi model, whatever the session's provider. Add one when the session's provider has no column above and Pi has no credentials for `anthropic`, because each alias then resolves to an `anthropic/*` ID and the `agent` call fails with `No API key found for anthropic`. The `agent` tool also takes a full `provider/id`, passed through unchanged, and `inherit-parent`, `auto`, or no `model` runs the child on the parent's current model. Diverse-model panels (`arena`, `architect`, `interrogate`, `how` critics, `reflect`) stay diverse only while their aliases resolve to distinct models. If one model family is all you can reach, vary the reasoning effort and note in the verdict that diversity was reduced.
+A `pi models: Gemini Helium (High)=<provider/id>, Gemini 3.8 Flash=<provider/id>` line in the Pi override sheet points each alias it names at another Pi model, whatever the session's provider. Add one when the session's provider has no column above and Pi has no credentials for `anthropic`, because each alias then resolves to an `anthropic/*` ID and the `agent` call fails with `No API key found for anthropic`. The `agent` tool also takes a full `provider/id`, passed through unchanged, and `inherit-parent`, `auto`, or no `model` runs the child on the parent's current model. Diverse-model panels (`arena`, `architect`, `interrogate`, `how` critics, `reflect`) stay diverse only while their aliases resolve to distinct models. If one model family is all you can reach, vary the reasoning effort and note in the verdict that diversity was reduced.
 
 `/setup-pstack` writes the configured model list. On Pi, keep the aliases and remap them with `pi models:`.
 
