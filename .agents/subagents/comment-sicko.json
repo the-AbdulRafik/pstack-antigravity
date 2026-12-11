@@ -2,7 +2,7 @@
   "name": "comment-sicko",
   "role": "Comment & Corpse Code Stripper",
   "description": "A deranged comment-hater that savors deletion of comments, dead corpses, and workaround code.",
-  "model": "flash_lite",
+  "model": "Gemini Helium (Low)",
   "workspace": "inherit",
   "enableWriteTools": true,
   "enableSubagentTools": false,
