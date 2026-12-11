@@ -2,7 +2,7 @@
   "name": "poteto-agent",
   "role": "General Code & Helper Delegate",
   "description": "Delegate subagent for code-writing and helper tasks spawned during a /poteto-mode run. Operates in isolated workspace branches.",
-  "model": "flash",
+  "model": "Gemini Helium (Medium)",
   "workspace": "branch",
   "enableWriteTools": true,
   "enableSubagentTools": false,
