@@ -44,10 +44,10 @@ function transformMarkdown(content, filename = '') {
   transformed = transformed.replace(/\.cursor\/skills\//g, '.agents/skills/');
 
   // 3. Model mappings
-  transformed = transformed.replace(/\bopus\b/g, 'Gemini 3.8 Flash (High Reasoning)');
-  transformed = transformed.replace(/\bfable\b/g, 'Gemini 3.8 Pro / High Reasoning');
-  transformed = transformed.replace(/\bhaiku\b/g, 'Gemini 3.8 Flash Lite');
-  transformed = transformed.replace(/\bsonnet\b/g, 'Gemini 3.8 Flash');
+  transformed = transformed.replace(/\bopus\b/g, 'Gemini Helium (High)');
+  transformed = transformed.replace(/\bfable\b/g, 'Gemini Helium (XHigh)');
+  transformed = transformed.replace(/\bhaiku\b/g, 'Gemini Helium (Low)');
+  transformed = transformed.replace(/\bsonnet\b/g, 'Gemini Helium (Medium)');
 
   // 4. Artifact & Proceed gate mappings
   transformed = transformed.replace(/\buncommitted `todo\.md` Markdown checklist\b/g, 'Antigravity Plan Artifact with `RequestFeedback: true`');
