@@ -1,7 +1,7 @@
 # Code Quality Audit Report: {{PROJECT_OR_PR}}
 
 > **Auditor Subagent:** `thermo-nuclear-code-quality`  
-> **Model:** `Gemini 4 Hydrogen (High Reasoning Effort) / Carbon`  
+> **Model:** `Gemini Helium (High) / Gemini Hydrogen (High)`  
 > **Verdict:** `{{QUALITY_VERDICT}}`  
 > **Max File Length Observed:** `{{MAX_FILE_LINES}} lines`
 
