@@ -1,7 +1,7 @@
 {
   "name": "pstack",
-  "version": "1.0.0",
-  "description": "Native Google Antigravity port of Lauren Tan (@poteto)'s SpaceX-inspired engineering playbooks",
+  "version": "1.3.0",
+  "description": "Native Google Antigravity port of Lauren Tan (@poteto)'s SpaceX-inspired engineering playbooks for Gemini Helium and Hydrogen",
   "author": "pstack-antigravity contributors",
   "license": "MIT",
   "homepage": "https://github.com/the-AbdulRafik/pstack-antigravity",
