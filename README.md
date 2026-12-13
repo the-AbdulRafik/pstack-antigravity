@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity%20Native-4285F4.svg)](https://antigravity.google)
 [![Tests](https://img.shields.io/badge/Tests-Passing%20(100%25)-success.svg)](evals/)
-[![Model: Gemini 4 Hydrogen](https://img.shields.io/badge/Model-Gemini%204%20Hydrogen-4285F4.svg)](#gemini-4-hydrogen-first-architecture)
+[![Model: Gemini Helium & Hydrogen](https://img.shields.io/badge/Model-Gemini%20Helium%20%26%20Hydrogen-4285F4.svg)](#gemini-helium--hydrogen-architecture)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **Lauren Tan ([@poteto](https://github.com/poteto))'s SpaceX-inspired engineering playbooks and skills, natively ported for the Google Antigravity agentic workspace.**
