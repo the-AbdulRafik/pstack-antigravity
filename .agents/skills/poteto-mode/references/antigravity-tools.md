@@ -13,7 +13,8 @@ In Google Antigravity, the skills and playbooks operate through Antigravity's na
 | **Ask the human a question** (`AskUserQuestion`) | `ask_question` | Renders an interactive modal in the UI with discrete selectable options and custom write-in fallback. |
 | **Dispatch a subagent** (`Agent` / `Task`) | `invoke_subagent` | Dispatches specialized subagents with explicit `Role`, `Prompt`, and `Model`. |
 | **Workspace Isolation** | `Workspace: "branch"` or `"share"` | Spawns workers inside an isolated git branch or worktree, preventing working copy clobbering. |
-| **Background Execution** | Agent Manager | Reactive wakeups notify the orchestrator when subagents or commands complete without polling loops. |
+| **Background Execution** | Agent Manager & `swarm` | Reactive wakeups notify the orchestrator when subagents or commands complete without polling loops. |
+| **Live Progress Tracking** | `update_steps` & `update_focus` | Streams live checklist steps and high-level phase summaries directly to the Antigravity UI. |
 | **Plan & Step Checkpoint** (`todo.md`) | Antigravity Plan Artifact | Generated via `write_file` with `ArtifactMetadata: { RequestFeedback: true }` (interactive Proceed Gate). |
 | **File Read** | `read_file` | Direct byte/line ranged read. |
 | **File Create / Edit** | `write_file` / `edit_file` | Strict drop-in replacement with regex/exact target verification. |
@@ -22,23 +23,23 @@ In Google Antigravity, the skills and playbooks operate through Antigravity's na
 
 ---
 
-## 2. Gemini Model Tier Configuration
+## 2. Gemini Helium & Hydrogen Model Tier Configuration
 
-In Google Antigravity, model tiers map to the Gemini family:
+In Google Antigravity, model tiers map directly to the **Gemini Helium** and **Gemini Hydrogen** providers across four thinking levels (`Low`, `Medium`, `High`, `XHigh`):
 
-| pstack Role Tier | Upstream Slugs | Antigravity Model Mapping | Antigravity Flag |
+| pstack Role Tier | Upstream Slugs | Antigravity Model Mapping | Antigravity `Model` Slug |
 | :--- | :--- | :--- | :--- |
-| **Strongest Judgment** | `fable` / `gpt-6-astra` | Gemini 3.8 Pro or Gemini 3.8 Flash (High Reasoning) | `Model: "pro"` or `Model: "inherit"` |
-| **Coordinator & Default** | `opus` / `gpt-6-sol` | Gemini 3.8 Flash (High Reasoning Effort) | `Model: "inherit"` |
-| **Worker / Coding** | `sonnet` / `gpt-6-sol` | Gemini 3.8 Flash | `Model: "flash"` |
-| **Linter / Sweeper** | `haiku` / `gpt-6-luna` | Gemini 3.8 Flash Lite | `Model: "flash_lite"` |
-| **Diverse Review Panel** | Multi-vendor | Gemini Pro + Flash + Flash Lite | Panels in `arena`, `architect`, `interrogate` |
+| **Strongest Judgment** | `fable` / `gpt-6-astra` | Gemini Helium (Extra High Thinking) | `Model: "Gemini Helium (XHigh)"` |
+| **Coordinator & Default** | `opus` / `gpt-6-sol` | Gemini Helium (High Thinking) | `Model: "inherit"` or `"Gemini Helium (High)"` |
+| **Worker / Coding** | `sonnet` / `gpt-6-sol` | Gemini Helium (Medium Thinking) | `Model: "Gemini Helium (Medium)"` |
+| **Linter / Sweeper** | `haiku` / `gpt-6-luna` | Gemini Helium (Low Thinking) | `Model: "Gemini Helium (Low)"` |
+| **Diverse Review Panel** | Multi-vendor | Helium + Hydrogen across thinking levels | `["inherit", "Gemini Helium (High)", "Gemini Hydrogen (High)", "Gemini Helium (Low)"]` |
 
 ---
 
 ## 3. Subagent Governance & Directed Acyclic Graph (DAG)
 
 To prevent infinite recursion, subagents are strictly leaf nodes:
-1. `poteto-agent`: General code-writing worker. Executes in isolated `Workspace: "branch"`.
-2. `comment-sicko`: Aggressive comment and suppression remover. Runs on `Model: "flash_lite"`.
-3. `thermo-nuclear-review`: Read-only audit gate. Cannot spawn subagents (`EnableSubagentTools: false`) and cannot mutate files (`EnableWriteTools: false`).
+1. `poteto-agent`: General code-writing worker. Executes in isolated `Workspace: "branch"` using `Model: "Gemini Helium (Medium)"`.
+2. `comment-sicko`: Aggressive comment and suppression remover. Runs on `Model: "Gemini Helium (Low)"`.
+3. `thermo-nuclear-review`: Read-only empirical audit gate. Cannot spawn subagents (`EnableSubagentTools: false`) and cannot mutate files (`EnableWriteTools: false`).
