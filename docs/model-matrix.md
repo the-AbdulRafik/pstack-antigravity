@@ -1,11 +1,12 @@
-# Gemini 4 Hydrogen-First Model Matrix
+# Gemini Helium & Hydrogen Model Matrix
 
-`pstack-antigravity` eliminates dependencies on expensive proprietary model tiers (`opus`, `fable`, `gpt-6-astra`), leveraging Google Antigravity's **Gemini 4 Hydrogen** tier with multi-model orchestration (**Carbon** / **Argon**).
+`pstack-antigravity` eliminates dependencies on expensive proprietary model tiers (`opus`, `fable`, `gpt-6-astra`), running natively on Google Antigravity's **Gemini Helium** and **Gemini Hydrogen** model providers.
 
 | Role | Antigravity Model | Effort | Responsibility |
 | :--- | :--- | :--- | :--- |
-| **Coordinator** | `inherit` / `Gemini 4 Carbon` | High | Matches playbooks, enforces invariants, writes plan artifacts |
-| **Worker Delegate** | `Gemini 4 Hydrogen` | Medium / High | Writes and edits code in isolated branch workspaces |
-| **Comment Stripper** | `Gemini 4 Hydrogen` | Low | Ultra-fast AST comment deletion and corpse cleanup |
-| **Security Auditor** | `inherit` / `Gemini 4 Carbon` | High / xhigh | Read-only independent audit for security and regressions |
-| **Code Quality** | `inherit` / `Gemini 4 Carbon` | High | Enforces 1,000-line limit and flags spaghetti branching |
+| **Coordinator** | `inherit` / `Gemini Helium (High)` | High | Matches playbooks, enforces invariants, writes plan artifacts |
+| **Strongest Judgment** | `Gemini Helium (XHigh)` | XHigh | Complex architecture, race conditions, and deep synthesis |
+| **Worker Delegate** | `Gemini Helium (Medium)` | Medium | Writes and edits code in isolated branch workspaces |
+| **Comment Stripper** | `Gemini Helium (Low)` | Low | Ultra-fast AST comment deletion and corpse cleanup |
+| **Security Auditor** | `inherit` / `Gemini Helium (High)` | High / XHigh | Read-only independent audit with empirical verification gate |
+| **Code Quality** | `inherit` / `Gemini Hydrogen (High)` | High | Enforces 1,000-line limit and flags spaghetti branching |
