@@ -65,7 +65,7 @@ Originally developed for Cursor by Lauren Tan and researched across harnesses by
 │  └──────────────────────────┬────────────────────────────┘  │
 │                             ▼                               │
 │  ┌───────────────────────────────────────────────────────┐  │
-│  │ comment-sicko (Gemini 4 Hydrogen Lite, Fast AST Sweep)│  │
+│  │ comment-sicko (Gemini Helium Low, Fast AST Sweep)     │  │
 │  │ Deletes corpse code, excuse comments & dead paths     │  │
 │  └──────────────────────────┬────────────────────────────┘  │
 │                             ▼                               │
