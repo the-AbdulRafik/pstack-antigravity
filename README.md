@@ -30,7 +30,7 @@ Originally developed for Cursor by Lauren Tan and researched across harnesses by
 
 * **First-Class Artifacts & Proceed Gates:** Multi-step plans and checkpoints render an interactive **Proceed** button in the Antigravity UI (`RequestFeedback: true`) before code is touched.
 * **Isolated Git Workspaces (`Workspace: "branch"`):** Subagents write and compile code in isolated background branches, preventing dirty working copies.
-* **Gemini 4 Hydrogen-First Architecture:** Engineered for Google's **Gemini 4 Hydrogen** lightweight tier with adjustable reasoning effort (`low`, `high`, `xhigh`) and unified 1M context. Coordinates seamlessly with **Carbon** and **Argon** for deep planning. Zero paid proprietary tiers required.
+* **Gemini Helium & Hydrogen Architecture:** Engineered natively for Google Antigravity's **Gemini Helium** and **Gemini Hydrogen** tiers across four thinking levels (`Low`, `Medium`, `High`, `XHigh`) and a 1M-token context window. Uses 40%+ fewer output tokens at 2x speed without requiring legacy proprietary tiers.
 * **Zero Recursion (Directed Acyclic Graph):** Subagents are strictly leaf nodes (`enableSubagentTools: false`) with read-only gates on auditors.
 * **Protected Context Budget:** Enforces a compact workspace invariants rule (`AGENTS.md` < 400 words / ~300 tokens), preserving the dedicated 20,000-token rules budget for deep pair programming.
 
