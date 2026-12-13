@@ -60,7 +60,7 @@ Originally developed for Cursor by Lauren Tan and researched across harnesses by
 ┌─────────────────────────────────────────────────────────────┐
 │ Phase 3: Isolated Subagent Execution (Leaf DAG)             │
 │  ┌───────────────────────────────────────────────────────┐  │
-│  │ poteto-agent (Gemini 4 Hydrogen, Workspace: "branch") │  │
+│  │ poteto-agent (Gemini Helium Medium, Workspace: branch)│  │
 │  │ Fixes root cause cleanly in isolated git branch       │  │
 │  └──────────────────────────┬────────────────────────────┘  │
 │                             ▼                               │
