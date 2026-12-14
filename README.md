@@ -159,21 +159,21 @@ To prevent runaway recursive loops where subagents spawn other subagents, all su
 
 | Subagent | Role | Model Tier | Tools & Permissions |
 | :--- | :--- | :--- | :--- |
-| **`poteto-agent`** | Worker Delegate | `Gemini 4 Hydrogen` | `Workspace: "branch"`, Read/Write, `enableSubagentTools: false` |
-| **`comment-sicko`** | Comment Stripper | `Gemini 4 Hydrogen (Low Effort)` | AST / Comment sweep, Read/Write, `enableSubagentTools: false` |
-| **`thermo-nuclear-review`** | Security Auditor | `Gemini 4 Carbon / Hydrogen (High)` | **Read-Only** (`enableWriteTools: false`), `enableSubagentTools: false` |
-| **`thermo-nuclear-code-quality`** | 1k-Line Auditor | `Gemini 4 Carbon / Hydrogen (High)` | **Read-Only** (`enableWriteTools: false`), `enableSubagentTools: false` |
+| **`poteto-agent`** | Worker Delegate | `Gemini Helium (Medium)` | `Workspace: "branch"`, Read/Write, `enableSubagentTools: false` |
+| **`comment-sicko`** | Comment Stripper | `Gemini Helium (Low)` | AST / Comment sweep, Read/Write, `enableSubagentTools: false` |
+| **`thermo-nuclear-review`** | Security Auditor | `Gemini Helium (High) / Hydrogen (High)` | **Read-Only** (`enableWriteTools: false`), `enableSubagentTools: false` |
+| **`thermo-nuclear-code-quality`** | 1k-Line Auditor | `Gemini Helium (High) / Hydrogen (High)` | **Read-Only** (`enableWriteTools: false`), `enableSubagentTools: false` |
 
 ---
 
-## Gemini 4 Hydrogen-First Architecture
+## Gemini Helium & Hydrogen Architecture
 
-Upstream pstack relied on expensive proprietary tiers (`opus`, `fable`, `gpt-6-astra`). 
+Upstream pstack relied on expensive proprietary tiers (`opus`, `fable`, `gpt-6-astra`).
 
-`pstack-antigravity` is engineered from first principles for Google Antigravity's **Gemini 4 Hydrogen** model:
-* **Hydrogen High-Speed Execution:** Delivers senior-architect reasoning, deep invariant checking, and thorough diff audits at maximum speed and lower quota consumption.
-* **Adjustable Reasoning Effort:** Native support for `low`, `high`, and `xhigh` thinking levels, allowing tasks to scale cognitive effort dynamically.
-* **Multi-Model Orchestration:** Works alongside heavy frontier models like **Carbon** and **Argon** for deep planning, delegating rapid execution sweeps to a swarm of **Hydrogen** subagents.
+`pstack-antigravity` is engineered from first principles for Google Antigravity's **Gemini Helium** and **Gemini Hydrogen** model providers:
+* **Gemini Helium Efficiency:** Matches Hydrogen's top intelligence score at `High` thinking while consuming over 40% fewer output tokens, and runs up to 2x faster at `XHigh`.
+* **Four Configurable Thinking Levels:** Native routing across `Low`, `Medium`, `High`, and `XHigh` tiers mapped directly to Antigravity's `invoke_subagent` `Model` schema.
+* **Dual-Provider Orchestration:** Pairs **Gemini Helium** for rapid parallel execution and `/swarm` fan-outs with **Gemini Hydrogen** for cross-model verification panels.
 * **1-Million-Token Context Window:** Handles large repository contexts, extensive test suites, and multi-file diffs without context exhaustion.
 
 ---
