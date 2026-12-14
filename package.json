@@ -1,7 +1,7 @@
 {
   "name": "pstack-antigravity",
   "version": "1.3.0",
-  "description": "SpaceX-inspired engineering playbooks and skills natively ported for Google Antigravity, optimized for Gemini 4 Hydrogen",
+  "description": "SpaceX-inspired engineering playbooks and skills natively ported for Google Antigravity, optimized for Gemini Helium and Hydrogen",
   "type": "module",
   "bin": {
     "pstack-antigravity": "bin/cli.js"
@@ -10,7 +10,7 @@
     "generate": "node tools/generate-skills.mjs",
     "verify": "node tools/verify-skills.mjs",
     "test:engine": "node tools/test-engine.mjs",
-    "test:unit": "node tests/subagent-dag.test.mjs && node tests/token-budget.test.mjs && node tests/eval-fixtures.test.mjs",
+    "test:unit": "node tests/subagent-dag.test.mjs && node tests/token-budget.test.mjs && node tests/eval-fixtures.test.mjs && node tests/model-matrix.test.mjs",
     "test:evals": "node tools/run-evals.mjs",
     "test": "node tools/verify-skills.mjs && node tools/test-engine.mjs && npm run test:unit && npm run test:evals",
     "sync:check": "node tools/check-upstream-drift.mjs"
@@ -18,8 +18,9 @@
   "keywords": [
     "antigravity",
     "google-antigravity",
-    "gemini-4",
+    "gemini-helium",
     "gemini-hydrogen",
+    "helium",
     "hydrogen",
     "pstack",
     "poteto-mode",
