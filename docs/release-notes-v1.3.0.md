@@ -10,3 +10,4 @@
 - Added `update_steps`, `update_focus`, and `swarm` mappings to `antigravity-tools.md`.
 - Added `tests/model-matrix.test.mjs` to enforce valid Antigravity runtime model strings.
 - Wired `tests/model-matrix.test.mjs` into `npm run test:unit` and `npm test`.
+- Updated artifact templates (`code-quality-artifact.md`, `review-verdict-artifact.md`).
