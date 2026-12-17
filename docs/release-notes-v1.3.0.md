@@ -15,3 +15,4 @@
 - Verified all 65 skills, 23 playbooks, 4 unit tests, and 7 behavioral evals pass.
 - Migrated worker subagent `poteto-agent` to `Gemini Helium (Medium)` for faster branch execution.
 - Migrated AST comment stripper `comment-sicko` to `Gemini Helium (Low)` for 40%+ token savings.
+- Retained `inherit` on `thermo-nuclear-review` and `thermo-nuclear-code-quality` for session parity.
