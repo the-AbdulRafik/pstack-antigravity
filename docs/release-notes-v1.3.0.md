@@ -32,3 +32,4 @@
 - Added `Gemini Helium (Low|Medium|High|XHigh)` and `Gemini Hydrogen (Low|Medium|High|XHigh)` to `models.json`.
 - Preserved backward-compatible `flash`, `flash_lite`, and `pro` aliases in `models.json`.
 - Updated `tools/generate-skills.mjs` regex transforms for future upstream skill syncs.
+- Updated `architect`, `arena`, `how`, `interrogate`, `poteto-mode`, `reflect`, `setup-pstack`, `swarm`, `why`.
