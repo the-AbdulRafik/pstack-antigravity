@@ -46,3 +46,4 @@
 - Preserved backward-compatible `flash`, `flash_lite`, and `pro` aliases in `models.json`.
 - Updated `tools/generate-skills.mjs` regex transforms for future upstream skill syncs.
 - Updated `architect`, `arena`, `how`, `interrogate`, `poteto-mode`, `reflect`, `setup-pstack`, `swarm`, `why`.
+- Added `update_steps`, `update_focus`, and `swarm` mappings to `antigravity-tools.md`.
