@@ -51,3 +51,4 @@
 - Wired `tests/model-matrix.test.mjs` into `npm run test:unit` and `npm test`.
 - Updated artifact templates (`code-quality-artifact.md`, `review-verdict-artifact.md`).
 - Updated `docs/model-matrix.md` and `README.md` architecture overview.
+- Verified all 65 skills, 23 playbooks, 4 unit tests, and 7 behavioral evals pass.
